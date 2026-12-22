@@ -1,0 +1,20 @@
+Package: gpm-proxy
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: net
+Maintainer: GPM <https://github.com/ngochoaitn>
+Installed-Size: 11042
+Depends: iptables
+Recommends: ca-certificates
+Filename: pool/main/g/gpm-proxy/gpm-proxy_1.0.0_amd64.deb
+Size: 4935616
+MD5sum: 6875cd26bb684fa5ec85a1b82adebd6c
+SHA1: 3492709a4713255c36b1429bf3fbd2ccb1d49c54
+SHA256: 113016710a398af0b2a4670300b0bbd7ae54d6901a9fcb52bd32fa529656cd25
+SHA512: f0a609a3276c5832dd4b0607a58d2f91bb9adec947921a3606e051763eeeb8d81c85ef25b725a24f77f8b3e9c285ae390f388ac6db2350ad7fd26e272b3ac65e
+Homepage: https://github.com/ngochoaitn/gpm-proxy-apt
+Description: HTTP + SOCKS5 proxy with per-user TCP/IP fingerprint
+ HTTP and SOCKS5 on a single port, UDP ASSOCIATE, per-user OS profile,
+ optional web admin.
+

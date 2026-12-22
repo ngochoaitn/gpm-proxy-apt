@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 10:43:45 +0000
+Label: gpm-proxy
+Origin: gpm-proxy
+Suite: stable
+MD5Sum:
+ 07bb7caade1f115bbe0ac95ed1c765fc              785 main/binary-amd64/Packages
+ f9ba325ff186ebb68f62437385b5c63d              540 main/binary-amd64/Packages.gz
+ dab3076026dfbd2a37c50454294c56a3              785 main/binary-arm64/Packages
+ 4ded88e098beae66907a04fff6227f12              537 main/binary-arm64/Packages.gz
+SHA1:
+ f35a3948e888dd3a6bc49c27b7b2e5abfb216be1              785 main/binary-amd64/Packages
+ 654f36e50beee2f8cc907276d8b3a33071c36857              540 main/binary-amd64/Packages.gz
+ 7ec14a654d965ad6c109f923f8012d65d44a52c6              785 main/binary-arm64/Packages
+ f7de01ac7e724c294df8f71a0da9fcc6207460eb              537 main/binary-arm64/Packages.gz
+SHA256:
+ f7671bc9e5cb8432f53308e3628dafb0d5a21cb256ad33d525190c0a8a70c924              785 main/binary-amd64/Packages
+ 403168807e85f8fa7d9e2e0215893f0050fb34768009fa2f41845c35b2995808              540 main/binary-amd64/Packages.gz
+ 02231af63d703940cbd2d919cc00f955a3d94d74f443e85747c53b9b1dfb4cc8              785 main/binary-arm64/Packages
+ 26783758893b63af487f363c820e8b679b432fe895ffeb29d5e512ee2e566152              537 main/binary-arm64/Packages.gz
+SHA512:
+ 248d77276e615618c31feba352c8a88b62ee48e5886dc8647f3320baa960ce5ee8245c52202848b3b9e7586a1edcb293ccedec1edcc774c773d7d8aa96b4f6f2              785 main/binary-amd64/Packages
+ caf119aa421b241eb99334c63479ad52fd475cc78902388517962fe6fdab0be88491201f6a901eae984091db448c7543ea61840d341c86fca8a3caa4eb3b9552              540 main/binary-amd64/Packages.gz
+ 8257bf1500e6ddd61a2c1cdb35fe9181ffee516314b630938d2a2eb5022327455afe84a026e493f53f63f0a0a497cf52175e853a0cbe5c972cd9d2f1389dc1b2              785 main/binary-arm64/Packages
+ 0531aa6581fe377290c4a1e8d7826dac188385bbc4843d548e23a8041fe5c7ede49192b97372c8ef2031f01cf6bfb7e1f72f06c4a79979fbb0fa0b9a53284dce              537 main/binary-arm64/Packages.gz
